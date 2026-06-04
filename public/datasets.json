@@ -1,0 +1,12 @@
+[
+  { "year": "2016", "path": "/delitos_2016.csv", "label": "delitos_2016.csv" },
+  { "year": "2017", "path": "/delitos_2017.csv", "label": "delitos_2017.csv" },
+  { "year": "2018", "path": "/delitos_2018.csv", "label": "delitos_2018.csv" },
+  { "year": "2019", "path": "/delitos_2019.csv", "label": "delitos_2019.csv" },
+  { "year": "2020", "path": "/delitos_2020.csv", "label": "delitos_2020.csv" },
+  { "year": "2021", "path": "/delitos_2021.csv", "label": "delitos_2021.csv" },
+  { "year": "2022", "path": "/delitos_2022.csv", "label": "delitos_2022.csv" },
+  { "year": "2023", "path": "/delitos_2023.csv", "label": "delitos_2023.csv" },
+  { "year": "2024", "path": "/delitos_2024.csv", "label": "delitos_2024.csv" },
+  { "year": "2025", "path": "/delitos_2025.csv", "label": "delitos_2025.csv" }
+]
